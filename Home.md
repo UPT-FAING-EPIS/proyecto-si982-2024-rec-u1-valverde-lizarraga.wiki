@@ -3,7 +3,7 @@
 
 # Índice
 
-1. [Introducción](1.-introduccion)
+1. [Introducción](1.-Introduccion)
 
    1.1. [Definición del problema](#definición-del-problema)
 
