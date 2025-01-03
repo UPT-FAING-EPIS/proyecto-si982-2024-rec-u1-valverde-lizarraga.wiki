@@ -5,11 +5,11 @@
 
 1. [Introducción](1.-Introducción)
 
-   1.1. [Definición del problema](#definición-del-problema)
+   1.1. [Definición del problema](1.1-Definición-del-Problema)
 
-   1.2. [Objetivo general y objetivos específicos](#objetivo-general-y-objetivos-específicos)
+   1.2. [Objetivo general y objetivos específicos](1.2-Objetivo-general-y-objetivos-específicos)
 
-   1.3. [Alcance](#alcance)
+   1.3. [Alcance](1.3-Alcance)
 
 2. [Vista General del Producto](#vista-general-del-producto)
 
